@@ -1,0 +1,1654 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Campus Bites Ultra</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet"
+        href="css/style.css">
+
+    <link rel="stylesheet"
+        href="css/responsive.css">
+
+    <!-- ICONS -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- FONT -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- LOADER -->
+    <div class="loader">
+
+        <div class="spinner"></div>
+
+    </div>
+
+    <!-- CART -->
+    <div class="cart-sidebar"
+        id="cartSidebar">
+
+        <div class="cart-header">
+
+            <h2>Your Cart</h2>
+
+            <i class="fa-solid fa-xmark"
+                id="closeCart"></i>
+
+        </div>
+
+        <div class="cart-items"
+            id="cartItems">
+
+        </div>
+
+        <div class="cart-footer">
+
+            <h3>
+                Total:
+                <span id="cartTotal">Rs 0</span>
+            </h3>
+
+            <button class="checkout-btn">
+                Checkout
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- CHECKOUT MODAL -->
+    <div class="checkout-modal"
+        id="checkoutModal">
+
+        <div class="checkout-box">
+
+            <h2>
+                Checkout Successful 🎉
+            </h2>
+
+            <p>
+                Your order has been placed.
+            </p>
+
+            <button id="closeCheckout">
+                Close
+            </button>
+
+        </div>
+
+    </div>
+
+ <!-- HEADER -->
+
+<header class="header">
+
+    <!-- LOGO -->
+
+    <div class="logo">
+
+        <div class="logo-icon">
+
+            <i class="fa-solid fa-utensils"></i>
+
+        </div>
+
+        <div class="logo-text">
+
+            <h2>
+                Campus Bites
+            </h2>
+
+            <span>
+                Premium Canteen
+            </span>
+
+        </div>
+
+    </div>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar"
+        id="navbar">
+
+        <a href="#home"
+            class="nav-link active">
+
+            Home
+
+        </a>
+
+        <a href="#menu"
+            class="nav-link">
+
+            Menu
+
+        </a>
+
+        <a href="#features"
+            class="nav-link">
+
+            Features
+
+        </a>
+
+        <a href="#reviews"
+            class="nav-link">
+
+            Reviews
+
+        </a>
+
+        <a href="#contact"
+            class="nav-link">
+
+            Contact
+
+        </a>
+
+    </nav>
+
+    <!-- RIGHT -->
+
+    <div class="header-right">
+
+        <!-- SEARCH -->
+
+        <div class="search-box">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <input type="text"
+                id="searchInput"
+                placeholder="Search food...">
+
+        </div>
+
+        <!-- THEME -->
+
+        <button class="theme-toggle"
+            id="themeToggle">
+
+            <i class="fa-solid fa-moon"></i>
+
+        </button>
+
+        <!-- CART -->
+
+        <button class="cart-icon"
+            id="cartIcon">
+
+            <i class="fa-solid fa-cart-shopping"></i>
+
+            <span id="cart-count">
+
+                0
+
+            </span>
+
+        </button>
+
+        <!-- MOBILE MENU -->
+
+        <button class="menu-btn"
+            id="menuBtn">
+
+            <i class="fa-solid fa-bars"></i>
+
+        </button>
+
+    </div>
+
+</header>
+
+   <!-- HERO -->
+
+<section class="hero"
+    id="home">
+
+    <!-- BACKGROUND -->
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-gradient"></div>
+
+    <!-- CONTENT -->
+
+    <div class="hero-container">
+
+        <!-- LEFT -->
+
+        <div class="hero-content">
+
+            <span class="hero-tag">
+
+                <i class="fa-solid fa-fire"></i>
+
+                BEST UNIVERSITY CANTEEN
+
+            </span>
+
+            <h1>
+
+                Eat Fresh <br>
+                Study Better
+
+            </h1>
+
+            <p>
+
+                Experience premium food,
+                handcrafted coffee and
+                aesthetic dining specially
+                designed for modern students.
+
+            </p>
+
+            <!-- BUTTONS -->
+
+            <div class="hero-buttons">
+
+                <button class="hero-btn"
+                    onclick="scrollToMenu()">
+
+                    Explore Menu
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </button>
+
+                <button class="hero-btn secondary-btn">
+
+                    Watch Video
+
+                    <i class="fa-solid fa-play"></i>
+
+                </button>
+
+            </div>
+
+            <!-- STATS -->
+
+            <div class="hero-stats">
+
+                <div>
+
+                    <h3>
+                        10K+
+                    </h3>
+
+                    <span>
+                        Students
+                    </span>
+
+                </div>
+
+                <div>
+
+                    <h3>
+                        150+
+                    </h3>
+
+                    <span>
+                        Food Items
+                    </span>
+
+                </div>
+
+                <div>
+
+                    <h3>
+                        4.9★
+                    </h3>
+
+                    <span>
+                        Ratings
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- RIGHT -->
+
+        <div class="hero-image">
+
+            <div class="image-circle"></div>
+
+            <img
+                src="https://images.unsplash.com/photo-1552566626-52f8b828add9?q=80&w=1400&auto=format&fit=crop">
+
+            <!-- FLOATING CARD -->
+
+            <div class="floating-card">
+
+                <i class="fa-solid fa-clock"></i>
+
+                <div>
+
+                    <h4>
+                        Open Now
+                    </h4>
+
+                    <p>
+                        Till 2:00 AM
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- LIVE INFO -->
+
+<section class="live-info">
+
+    <div class="info-container">
+
+        <!-- CLOCK -->
+
+        <div class="info-card">
+
+            <div class="info-icon">
+
+                <i class="fa-solid fa-clock"></i>
+
+            </div>
+
+            <div>
+
+                <h2 id="clock">
+
+                    12:00:00
+
+                </h2>
+
+                <p>
+                    Campus Time
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- STUDENTS -->
+
+        <div class="info-card">
+
+            <div class="info-icon">
+
+                <i class="fa-solid fa-users"></i>
+
+            </div>
+
+            <div>
+
+                <h2>
+                    10K+
+                </h2>
+
+                <p>
+                    Students Served
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- FOOD -->
+
+        <div class="info-card">
+
+            <div class="info-icon">
+
+                <i class="fa-solid fa-burger"></i>
+
+            </div>
+
+            <div>
+
+                <h2>
+                    150+
+                </h2>
+
+                <p>
+                    Food Items
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- RATINGS -->
+
+        <div class="info-card">
+
+            <div class="info-icon">
+
+                <i class="fa-solid fa-star"></i>
+
+            </div>
+
+            <div>
+
+                <h2>
+                    4.9★
+
+                </h2>
+
+                <p>
+                    Ratings
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- FEATURES -->
+
+<section class="features"
+    id="features">
+
+    <!-- TOP -->
+
+    <div class="features-top">
+
+        <span>
+            WHY CHOOSE US
+        </span>
+
+        <h2>
+            Experience The <br>
+            Best Campus Dining
+        </h2>
+
+        <p>
+            We combine premium food,
+            fast service and aesthetic
+            atmosphere to create the
+            perfect university canteen.
+        </p>
+
+    </div>
+
+    <!-- FEATURE GRID -->
+
+    <div class="feature-grid">
+
+        <!-- CARD -->
+
+        <div class="feature-card">
+
+            <div class="feature-icon">
+
+                <i class="fa-solid fa-burger"></i>
+
+            </div>
+
+            <div class="feature-number">
+
+                01
+
+            </div>
+
+            <h3>
+                Fresh Meals
+            </h3>
+
+            <p>
+                Freshly prepared meals
+                everyday using premium
+                quality ingredients.
+            </p>
+
+        </div>
+
+        <!-- CARD -->
+
+        <div class="feature-card">
+
+            <div class="feature-icon">
+
+                <i class="fa-solid fa-mug-hot"></i>
+
+            </div>
+
+            <div class="feature-number">
+
+                02
+
+            </div>
+
+            <h3>
+                Premium Coffee
+            </h3>
+
+            <p>
+                Enjoy handcrafted coffee
+                perfect for studying,
+                relaxing and chilling.
+            </p>
+
+        </div>
+
+        <!-- CARD -->
+
+        <div class="feature-card">
+
+            <div class="feature-icon">
+
+                <i class="fa-solid fa-truck-fast"></i>
+
+            </div>
+
+            <div class="feature-number">
+
+                03
+
+            </div>
+
+            <h3>
+                Fast Delivery
+            </h3>
+
+            <p>
+                Lightning fast delivery
+                across campus with
+                real-time service.
+            </p>
+
+        </div>
+
+        <!-- CARD -->
+
+        <div class="feature-card">
+
+            <div class="feature-icon">
+
+                <i class="fa-solid fa-wifi"></i>
+
+            </div>
+
+            <div class="feature-number">
+
+                04
+
+            </div>
+
+            <h3>
+                Free WiFi
+            </h3>
+
+            <p>
+                High-speed internet access
+                for study sessions,
+                meetings and projects.
+            </p>
+
+        </div>
+
+        <!-- CARD -->
+
+        <div class="feature-card">
+
+            <div class="feature-icon">
+
+                <i class="fa-solid fa-couch"></i>
+
+            </div>
+
+            <div class="feature-number">
+
+                05
+
+            </div>
+
+            <h3>
+                Comfortable Seating
+            </h3>
+
+            <p>
+                Relax in our modern
+                aesthetic lounge inspired
+                dining environment.
+            </p>
+
+        </div>
+
+        <!-- CARD -->
+
+        <div class="feature-card">
+
+            <div class="feature-icon">
+
+                <i class="fa-solid fa-clock"></i>
+
+            </div>
+
+            <div class="feature-number">
+
+                06
+
+            </div>
+
+            <h3>
+                Open Late Night
+            </h3>
+
+            <p>
+                Available during late
+                study hours for students
+                and campus visitors.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- MENU -->
+
+<section class="menu-section"
+    id="menu">
+
+    <!-- TOP -->
+
+    <div class="menu-top">
+
+        <span>
+            OUR SPECIAL MENU
+        </span>
+
+        <h2>
+            Fresh Food <br>
+            Crafted Daily
+        </h2>
+
+        <p>
+            Explore our premium collection
+            of burgers, pizzas, desserts
+            and refreshing drinks.
+        </p>
+
+    </div>
+
+    <!-- FILTERS -->
+
+    <div class="filters">
+
+        <button class="filter-btn active"
+            data-filter="all">
+
+            All
+
+        </button>
+
+        <button class="filter-btn"
+            data-filter="burger">
+
+            Burgers
+
+        </button>
+
+        <button class="filter-btn"
+            data-filter="pizza">
+
+            Pizza
+
+        </button>
+
+        <button class="filter-btn"
+            data-filter="pasta">
+
+            Pasta
+
+        </button>
+
+        <button class="filter-btn"
+            data-filter="drinks">
+
+            Drinks
+
+        </button>
+
+        <button class="filter-btn"
+            data-filter="dessert">
+
+            Desserts
+
+        </button>
+
+    </div>
+
+    <!-- FOOD GRID -->
+
+    <div class="food-grid">
+
+        <!-- BURGER -->
+
+        <div class="food-card burger">
+
+            <div class="food-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=1200&auto=format&fit=crop">
+
+                <div class="food-overlay">
+
+                    <span>
+                        Popular
+                    </span>
+
+                </div>
+
+            </div>
+
+            <div class="food-content">
+
+                <div class="food-title">
+
+                    <h3>
+                        Cheese Burger
+                    </h3>
+
+                    <div class="rating">
+
+                        <i class="fa-solid fa-star"></i>
+
+                        4.9
+
+                    </div>
+
+                </div>
+
+                <p>
+                    Juicy grilled beef burger
+                    with premium cheddar cheese.
+                </p>
+
+                <div class="food-bottom">
+
+                    <div class="price">
+
+                        Rs 899
+
+                    </div>
+
+                    <button class="add-cart">
+
+                        <i class="fa-solid fa-cart-shopping"></i>
+
+                        Add
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- PIZZA -->
+
+        <div class="food-card pizza">
+
+            <div class="food-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=1200&auto=format&fit=crop">
+
+                <div class="food-overlay">
+
+                    <span>
+                        Best Seller
+                    </span>
+
+                </div>
+
+            </div>
+
+            <div class="food-content">
+
+                <div class="food-title">
+
+                    <h3>
+                        Pepperoni Pizza
+                    </h3>
+
+                    <div class="rating">
+
+                        <i class="fa-solid fa-star"></i>
+
+                        4.8
+
+                    </div>
+
+                </div>
+
+                <p>
+                    Crispy cheesy pizza
+                    loaded with pepperoni.
+                </p>
+
+                <div class="food-bottom">
+
+                    <div class="price">
+
+                        Rs 1499
+
+                    </div>
+
+                    <button class="add-cart">
+
+                        <i class="fa-solid fa-cart-shopping"></i>
+
+                        Add
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- DRINK -->
+
+        <div class="food-card drinks">
+
+            <div class="food-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1200&auto=format&fit=crop">
+
+                <div class="food-overlay">
+
+                    <span>
+                        Fresh
+                    </span>
+
+                </div>
+
+            </div>
+
+            <div class="food-content">
+
+                <div class="food-title">
+
+                    <h3>
+                        Cold Coffee
+                    </h3>
+
+                    <div class="rating">
+
+                        <i class="fa-solid fa-star"></i>
+
+                        4.7
+
+                    </div>
+
+                </div>
+
+                <p>
+                    Chilled creamy coffee
+                    with chocolate topping.
+                </p>
+
+                <div class="food-bottom">
+
+                    <div class="price">
+
+                        Rs 499
+
+                    </div>
+
+                    <button class="add-cart">
+
+                        <i class="fa-solid fa-cart-shopping"></i>
+
+                        Add
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- DESSERT -->
+
+        <div class="food-card dessert">
+
+            <div class="food-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1551024601-bec78aea704b?q=80&w=1200&auto=format&fit=crop">
+
+                <div class="food-overlay">
+
+                    <span>
+                        Sweet
+                    </span>
+
+                </div>
+
+            </div>
+
+            <div class="food-content">
+
+                <div class="food-title">
+
+                    <h3>
+                        Chocolate Donut
+                    </h3>
+
+                    <div class="rating">
+
+                        <i class="fa-solid fa-star"></i>
+
+                        4.9
+
+                    </div>
+
+                </div>
+
+                <p>
+                    Soft donut topped
+                    with rich chocolate glaze.
+                </p>
+
+                <div class="food-bottom">
+
+                    <div class="price">
+
+                        Rs 599
+
+                    </div>
+
+                    <button class="add-cart">
+
+                        <i class="fa-solid fa-cart-shopping"></i>
+
+                        Add
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- FRIES -->
+
+        <div class="food-card burger">
+
+            <div class="food-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1576107232684-1279f390859f?q=80&w=1200&auto=format&fit=crop">
+
+                <div class="food-overlay">
+
+                    <span>
+                        Crispy
+                    </span>
+
+                </div>
+
+            </div>
+
+            <div class="food-content">
+
+                <div class="food-title">
+
+                    <h3>
+                        French Fries
+                    </h3>
+
+                    <div class="rating">
+
+                        <i class="fa-solid fa-star"></i>
+
+                        4.6
+
+                    </div>
+
+                </div>
+
+                <p>
+                    Golden crispy fries
+                    with spicy seasoning.
+                </p>
+
+                <div class="food-bottom">
+
+                    <div class="price">
+
+                        Rs 699
+
+                    </div>
+
+                    <button class="add-cart">
+
+                        <i class="fa-solid fa-cart-shopping"></i>
+
+                        Add
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- PASTA -->
+
+        <div class="food-card pasta">
+
+            <div class="food-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?q=80&w=1200&auto=format&fit=crop">
+
+                <div class="food-overlay">
+
+                    <span>
+                        Italian
+                    </span>
+
+                </div>
+
+            </div>
+
+            <div class="food-content">
+
+                <div class="food-title">
+
+                    <h3>
+                        Italian Pasta
+                    </h3>
+
+                    <div class="rating">
+
+                        <i class="fa-solid fa-star"></i>
+
+                        4.8
+
+                    </div>
+
+                </div>
+
+                <p>
+                    Creamy white sauce pasta
+                    with herbs and cheese.
+                </p>
+
+                <div class="food-bottom">
+
+                    <div class="price">
+
+                        Rs 1199
+
+                    </div>
+
+                    <button class="add-cart">
+
+                        <i class="fa-solid fa-cart-shopping"></i>
+
+                        Add
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- REVIEWS -->
+
+<section class="reviews"
+    id="reviews">
+
+    <!-- TOP -->
+
+    <div class="reviews-top">
+
+        <span>
+            TESTIMONIALS
+        </span>
+
+        <h2>
+            What Students <br>
+            Say About Us
+        </h2>
+
+        <p>
+            Thousands of students love
+            our food, atmosphere and
+            premium service experience.
+        </p>
+
+    </div>
+
+    <!-- REVIEW GRID -->
+
+    <div class="review-grid">
+
+        <!-- REVIEW 1 -->
+
+        <div class="review-card">
+
+            <div class="quote-icon">
+
+                <i class="fa-solid fa-quote-right"></i>
+
+            </div>
+
+            <div class="review-header">
+
+                <img
+                    src="https://randomuser.me/api/portraits/women/44.jpg">
+
+                <div>
+
+                    <h3>
+                        Sarah Khan
+                    </h3>
+
+                    <span>
+                        Computer Science
+                    </span>
+
+                </div>
+
+            </div>
+
+            <div class="stars">
+
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+
+            </div>
+
+            <p>
+                Amazing burgers, premium coffee
+                and beautiful ambience.
+                Perfect place for studying
+                with friends.
+            </p>
+
+        </div>
+
+        <!-- REVIEW 2 -->
+
+        <div class="review-card">
+
+            <div class="quote-icon">
+
+                <i class="fa-solid fa-quote-right"></i>
+
+            </div>
+
+            <div class="review-header">
+
+                <img
+                    src="https://randomuser.me/api/portraits/men/32.jpg">
+
+                <div>
+
+                    <h3>
+                        Ali Ahmed
+                    </h3>
+
+                    <span>
+                        Software Engineering
+                    </span>
+
+                </div>
+
+            </div>
+
+            <div class="stars">
+
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star-half-stroke"></i>
+
+            </div>
+
+            <p>
+                Best university canteen experience.
+                Fast service, fresh meals
+                and highly aesthetic environment.
+            </p>
+
+        </div>
+
+        <!-- REVIEW 3 -->
+
+        <div class="review-card">
+
+            <div class="quote-icon">
+
+                <i class="fa-solid fa-quote-right"></i>
+
+            </div>
+
+            <div class="review-header">
+
+                <img
+                    src="https://randomuser.me/api/portraits/women/68.jpg">
+
+                <div>
+
+                    <h3>
+                        Ayesha Noor
+                    </h3>
+
+                    <span>
+                        Business Student
+                    </span>
+
+                </div>
+
+            </div>
+
+            <div class="stars">
+
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+
+            </div>
+
+            <p>
+                Their desserts and coffee
+                are absolutely incredible.
+                Love the modern interior design.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- CONTACT -->
+
+<section class="contact"
+    id="contact">
+
+    <div class="contact-container">
+
+        <!-- LEFT -->
+
+        <div class="contact-info">
+
+            <span>
+                GET IN TOUCH
+            </span>
+
+            <h2>
+                We'd Love <br>
+                To Hear From You
+            </h2>
+
+            <p>
+                Have questions about menu,
+                delivery, reservations or events?
+                Send us a message anytime.
+            </p>
+
+            <div class="contact-details">
+
+                <div class="detail">
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    <div>
+
+                        <h4>
+                            Address
+                        </h4>
+
+                        <p>
+                            University Campus,
+                            Islamabad
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="detail">
+
+                    <i class="fa-solid fa-phone"></i>
+
+                    <div>
+
+                        <h4>
+                            Phone
+                        </h4>
+
+                        <p>
+                            +92 300 1234567
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="detail">
+
+                    <i class="fa-solid fa-envelope"></i>
+
+                    <div>
+
+                        <h4>
+                            Email
+                        </h4>
+
+                        <p>
+                            campusbites@gmail.com
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- RIGHT -->
+
+        <div class="contact-form-box">
+
+            <form class="contact-form">
+
+                <div class="input-box">
+
+                    <input type="text"
+                        required>
+
+                    <label>
+                        Full Name
+                    </label>
+
+                </div>
+
+                <div class="input-box">
+
+                    <input type="email"
+                        required>
+
+                    <label>
+                        Email Address
+                    </label>
+
+                </div>
+
+                <div class="input-box">
+
+                    <input type="text"
+                        required>
+
+                    <label>
+                        Subject
+                    </label>
+
+                </div>
+
+                <div class="input-box textarea-box">
+
+                    <textarea required></textarea>
+
+                    <label>
+                        Your Message
+                    </label>
+
+                </div>
+
+                <button type="submit"
+                    class="contact-btn">
+
+                    Send Message
+
+                    <i class="fa-solid fa-paper-plane"></i>
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+   <!-- FOOTER -->
+
+<footer class="footer">
+
+    <!-- TOP -->
+
+    <div class="footer-top">
+
+        <!-- BRAND -->
+
+        <div class="footer-brand">
+
+            <div class="footer-logo">
+
+                <i class="fa-solid fa-utensils"></i>
+
+                <h2>
+                    Campus Bites
+                </h2>
+
+            </div>
+
+            <p>
+                Premium university canteen experience
+                designed for modern students.
+                Fresh meals, premium coffee,
+                desserts and unforgettable vibes.
+            </p>
+
+            <div class="social-icons">
+
+                <a href="https://facebook.com"
+                    target="_blank">
+
+                    <i class="fa-brands fa-facebook-f"></i>
+
+                </a>
+
+                <a href="https://instagram.com"
+                    target="_blank">
+
+                    <i class="fa-brands fa-instagram"></i>
+
+                </a>
+
+                <a href="https://twitter.com"
+                    target="_blank">
+
+                    <i class="fa-brands fa-x-twitter"></i>
+
+                </a>
+
+                <a href="https://linkedin.com"
+                    target="_blank">
+
+                    <i class="fa-brands fa-linkedin-in"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- LINKS -->
+
+        <div class="footer-links">
+
+            <h3>
+                Quick Links
+            </h3>
+
+            <a href="#home">
+                <i class="fa-solid fa-chevron-right"></i>
+                Home
+            </a>
+
+            <a href="#menu">
+                <i class="fa-solid fa-chevron-right"></i>
+                Menu
+            </a>
+
+            <a href="#features">
+                <i class="fa-solid fa-chevron-right"></i>
+                Features
+            </a>
+
+            <a href="#reviews">
+                <i class="fa-solid fa-chevron-right"></i>
+                Reviews
+            </a>
+
+            <a href="#contact">
+                <i class="fa-solid fa-chevron-right"></i>
+                Contact
+            </a>
+
+        </div>
+
+        <!-- CONTACT -->
+
+        <div class="footer-contact">
+
+            <h3>
+                Contact Info
+            </h3>
+
+            <div class="footer-contact-box">
+
+                <i class="fa-solid fa-location-dot"></i>
+
+                <span>
+                    University Campus, Islamabad
+                </span>
+
+            </div>
+
+            <div class="footer-contact-box">
+
+                <i class="fa-solid fa-envelope"></i>
+
+                <span>
+                    campusbites@gmail.com
+                </span>
+
+            </div>
+
+            <div class="footer-contact-box">
+
+                <i class="fa-solid fa-phone"></i>
+
+                <span>
+                    +92 300 1234567
+                </span>
+
+            </div>
+
+        </div>
+
+        <!-- NEWSLETTER -->
+
+        <div class="footer-newsletter">
+
+            <h3>
+                Newsletter
+            </h3>
+
+            <p>
+                Subscribe to get latest offers
+                and new menu updates.
+            </p>
+
+            <form class="newsletter-form">
+
+                <input type="email"
+                    placeholder="Enter your email">
+
+                <button type="submit">
+
+                    Subscribe
+
+                </button>
+
+            </form>
+
+        </div>
+
+    
+
+    </div>
+
+</footer>
+
+    <!-- TOAST -->
+    <div class="toast"
+        id="toast">
+
+        Item Added To Cart
+
+    </div>
+
+    <!-- JS -->
+    <script src="app.js"></script>
+
+</body>
+
+</html>
